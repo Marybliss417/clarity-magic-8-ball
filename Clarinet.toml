@@ -1,0 +1,20 @@
+[project]
+name = "clarity-magic-8-ball"
+authors = []
+description = "Magic 8-ball contract using blockchain height for randomness, returns one of eight responses based on random blockchain data"
+telemetry = true
+cache_dir = "./.cache"
+requirements = []
+
+[contracts.eight-ball-core]
+path = "contracts/eight-ball-core.clar"
+clarity_version = 2
+epoch = 2.4
+
+[contracts.response-buffer-manager]
+path = "contracts/response-buffer-manager.clar"
+clarity_version = 2
+epoch = 2.4
+
+[repl]
+analysis = "contracts/*.clar"
